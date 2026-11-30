@@ -157,8 +157,8 @@ importers:
         specifier: ~0.7.4
         version: 0.7.4(@lynx-js/rspeedy@0.19.0(@rspack/core@2.3.3(@swc/helpers@0.5.24))(@types/node@25.9.6)(core-js@3.47.0)(csso@5.0.5)(esbuild@0.27.3)(tslib@2.8.1)(typescript@6.0.3))(@rsbuild/core@1.7.5)
       '@lynx-js/react-rsbuild-plugin':
-        specifier: ~0.22.4
-        version: 0.22.4(@lynx-js/react@0.116.3(@lynx-js/types@3.7.0)(@types/react@19.3.0))(@lynx-js/rspeedy@0.19.0(@rspack/core@2.3.3(@swc/helpers@0.5.24))(@types/node@25.9.6)(core-js@3.47.0)(csso@5.0.5)(esbuild@0.27.3)(tslib@2.8.1)(typescript@6.0.3))(@rsbuild/core@1.7.5)(csso@5.0.5)(esbuild@0.27.3)(tslib@2.8.1)
+        specifier: ~0.22.5
+        version: 0.22.5(@lynx-js/react@0.116.3(@lynx-js/types@3.7.0)(@types/react@19.3.0))(@lynx-js/rspeedy@0.19.0(@rspack/core@2.3.3(@swc/helpers@0.5.24))(@types/node@25.9.6)(core-js@3.47.0)(csso@5.0.5)(esbuild@0.27.3)(tslib@2.8.1)(typescript@6.0.3))(@rsbuild/core@1.7.5)(csso@5.0.5)(esbuild@0.27.3)(tslib@2.8.1)
       '@lynx-js/rspeedy':
         specifier: ~0.19.0
         version: 0.19.0(@rspack/core@2.3.3(@swc/helpers@0.5.24))(@types/node@25.9.6)(core-js@3.47.0)(csso@5.0.5)(esbuild@0.27.3)(tslib@2.8.1)(typescript@6.0.3)
@@ -874,8 +874,8 @@ packages:
       '@rsbuild/core':
         optional: true
 
-  '@lynx-js/react-alias-rsbuild-plugin@0.22.4':
-    resolution: {integrity: sha512-DBQwAL81sRg4d2k+43/apgYXLAkKJlYUE7emi8nZ2pf7f9Mw/Zli9LjxwiOYFyVWkua2U1HHkeo7r1LkXqFPyg==}
+  '@lynx-js/react-alias-rsbuild-plugin@0.22.5':
+    resolution: {integrity: sha512-cJ9DZiXMtZrUWw+4KkTIBtGTBUW1Eu6PnWrs/gE0QDZ9ksI4h48muem6E26oPG/Chjbsk3BIM4q6PzeRMU9+eA==}
     engines: {node: '>=18'}
     peerDependencies:
       '@lynx-js/react': ^0.128.0 || ^0.129.0
@@ -895,8 +895,8 @@ packages:
     peerDependencies:
       '@lynx-js/react-webpack-plugin': ^0.3.0 || ^0.4.0 || ^0.5.0 || ^0.6.0 || ^0.7.0 || ^0.8.0 || ^0.9.0 || ^0.10.0 || ^0.11.0 || ^0.12.0 || ^0.13.0 || ^0.14.0 || ^0.15.0
 
-  '@lynx-js/react-rsbuild-plugin@0.22.4':
-    resolution: {integrity: sha512-3XpHSjrZqNguChf6P9Xh6x/F5Ffuwm18yxji+BF1VCtZYdWfSAEPrllMN4p3c4xBO7MfH13Wah5Z8HG4LkkfaA==}
+  '@lynx-js/react-rsbuild-plugin@0.22.5':
+    resolution: {integrity: sha512-9LvIKJh4AkthTVL0G4xYnGd+lFim59A/orartxu+FGIVB0mgbKsAFQVkhp3RdF7aIkl24aGfXyFthgPCifNmew==}
     engines: {node: '>=18'}
     peerDependencies:
       '@lynx-js/react': ^0.128.0 || ^0.129.0
@@ -910,8 +910,8 @@ packages:
       '@rsbuild/core':
         optional: true
 
-  '@lynx-js/react-webpack-plugin@0.15.2':
-    resolution: {integrity: sha512-P1Sx3Pgk5eW0Cxw0YpUc0ZsCf7bnro7OrylW6i8pJDT1MYvFFMTcKXufz9NHY5qu0t70UTO/Zsl5MJKpw26ghg==}
+  '@lynx-js/react-webpack-plugin@0.15.3':
+    resolution: {integrity: sha512-vY4v/sI1XqtjryBTQL7EvSpK7uuV5bDAIbxC+33A3b5xB9aPmbf7jgdVeFHBTbY1ssgeyAPJsLeSeV1yhQzjNA==}
     engines: {node: '>=18'}
     peerDependencies:
       '@lynx-js/react': ^0.128.0 || ^0.129.0
@@ -931,6 +931,15 @@ packages:
 
   '@lynx-js/rsbuild-plugin@0.2.0':
     resolution: {integrity: sha512-4GWdL5ST7KYC55xN/1ALPmqtKoyZKgkuHMkQXOo3gdL9tMPEFhnROdad4iCA84yGr8xRlLBrWvOtIMk6XtrYnA==}
+    engines: {node: '>=18'}
+    peerDependencies:
+      '@rsbuild/core': ^2.0.0
+    peerDependenciesMeta:
+      '@rsbuild/core':
+        optional: true
+
+  '@lynx-js/rsbuild-plugin@0.2.1':
+    resolution: {integrity: sha512-KRHLEh1ADXcA/mGgWuNoHSTpTmvB8RNZB5DRCct3O4zU2kR1VKUelNN66J/HRYG9OPfk3BsIaffYIUQOY64i6A==}
     engines: {node: '>=18'}
     peerDependencies:
       '@rsbuild/core': ^2.0.0
@@ -959,6 +968,10 @@ packages:
   '@lynx-js/tasm@0.0.49':
     resolution: {integrity: sha512-sI+xmLXaMvXWFN5n47kYNHFEMIEpkrz/bVvU2GwvhB26lXfYPdSNedE3bh85vfW/vAmYsB/TbKwtiNhXgN3LDw==}
     hasBin: true
+
+  '@lynx-js/template-webpack-plugin@0.16.10':
+    resolution: {integrity: sha512-e6eqtN/rW3HJ7FYz/5BGQ70zLOTTCdJ0Q/bCJjLu5RkcPSKBKB0fiPq21O/DG7dDKxEp3e2JoVJ/d384QPuL7A==}
+    engines: {node: ^18.14 || >=19.4}
 
   '@lynx-js/template-webpack-plugin@0.16.9':
     resolution: {integrity: sha512-K31IY+3EpZ9EzoaJivJiFTHH6p8l9OyJlEHSZLz3v+Sd3ZLAA6P0la7iKEzqOHpoKKbFkXo03Jh21sbfQRU94Q==}
@@ -1012,6 +1025,9 @@ packages:
 
   '@lynx-js/web-rsbuild-server-middleware@0.26.9':
     resolution: {integrity: sha512-5CAwfH/lSJZeVIcw5EB6CnZbP8sUNiGOoC0NIiXiqSegt1dEcnHUe65FZP7deBEind8hr1YuJwtwXWWaANbCZA==}
+
+  '@lynx-js/web-rsbuild-server-middleware@0.27.0':
+    resolution: {integrity: sha512-8itgdqDeyGlwZF6mE54LqhrO5hrRnO+FnTsqhcedld7FtzkK5tm/x/bphTZtQO/cjjISklVSpp4twmZ1L8BVCg==}
 
   '@lynx-js/web-worker-rpc@0.26.9':
     resolution: {integrity: sha512-0kfbFmvBzNiTxIrY8ob2MGTge+cWjMDYpRvJgyHri61VPHTdvTTlPTeiZG+XVDfJX649/DiW/9O50gvxWIgIug==}
@@ -4269,9 +4285,9 @@ snapshots:
     dependencies:
       '@lynx-js/webpack-runtime-globals': 0.0.9
 
-  '@lynx-js/css-extract-webpack-plugin@0.11.2(@lynx-js/template-webpack-plugin@0.16.9(tslib@2.8.1))':
+  '@lynx-js/css-extract-webpack-plugin@0.11.2(@lynx-js/template-webpack-plugin@0.16.10(tslib@2.8.1))':
     dependencies:
-      '@lynx-js/template-webpack-plugin': 0.16.9(tslib@2.8.1)
+      '@lynx-js/template-webpack-plugin': 0.16.10(tslib@2.8.1)
 
   '@lynx-js/css-serializer@0.1.9':
     dependencies:
@@ -4306,26 +4322,26 @@ snapshots:
       '@lynx-js/rspeedy': 0.19.0(@rspack/core@2.3.3(@swc/helpers@0.5.24))(@types/node@25.9.6)(core-js@3.47.0)(csso@5.0.5)(esbuild@0.27.3)(tslib@2.8.1)(typescript@6.0.3)
       '@rsbuild/core': 1.7.5
 
-  '@lynx-js/react-alias-rsbuild-plugin@0.22.4(@lynx-js/react@0.116.3(@lynx-js/types@3.7.0)(@types/react@19.3.0))(@lynx-js/rspeedy@0.19.0(@rspack/core@2.3.3(@swc/helpers@0.5.24))(@types/node@25.9.6)(core-js@3.47.0)(csso@5.0.5)(esbuild@0.27.3)(tslib@2.8.1)(typescript@6.0.3))(@rsbuild/core@1.7.5)':
+  '@lynx-js/react-alias-rsbuild-plugin@0.22.5(@lynx-js/react@0.116.3(@lynx-js/types@3.7.0)(@types/react@19.3.0))(@lynx-js/rspeedy@0.19.0(@rspack/core@2.3.3(@swc/helpers@0.5.24))(@types/node@25.9.6)(core-js@3.47.0)(csso@5.0.5)(esbuild@0.27.3)(tslib@2.8.1)(typescript@6.0.3))(@rsbuild/core@1.7.5)':
     optionalDependencies:
       '@lynx-js/react': 0.116.3(@lynx-js/types@3.7.0)(@types/react@19.3.0)
       '@lynx-js/rspeedy': 0.19.0(@rspack/core@2.3.3(@swc/helpers@0.5.24))(@types/node@25.9.6)(core-js@3.47.0)(csso@5.0.5)(esbuild@0.27.3)(tslib@2.8.1)(typescript@6.0.3)
       '@rsbuild/core': 1.7.5
 
-  '@lynx-js/react-refresh-webpack-plugin@0.4.7(@lynx-js/react-webpack-plugin@0.15.2(@lynx-js/react@0.116.3(@lynx-js/types@3.7.0)(@types/react@19.3.0))(@lynx-js/template-webpack-plugin@0.16.9(tslib@2.8.1)))':
+  '@lynx-js/react-refresh-webpack-plugin@0.4.7(@lynx-js/react-webpack-plugin@0.15.3(@lynx-js/react@0.116.3(@lynx-js/types@3.7.0)(@types/react@19.3.0))(@lynx-js/template-webpack-plugin@0.16.10(tslib@2.8.1)))':
     dependencies:
-      '@lynx-js/react-webpack-plugin': 0.15.2(@lynx-js/react@0.116.3(@lynx-js/types@3.7.0)(@types/react@19.3.0))(@lynx-js/template-webpack-plugin@0.16.9(tslib@2.8.1))
+      '@lynx-js/react-webpack-plugin': 0.15.3(@lynx-js/react@0.116.3(@lynx-js/types@3.7.0)(@types/react@19.3.0))(@lynx-js/template-webpack-plugin@0.16.10(tslib@2.8.1))
 
-  '@lynx-js/react-rsbuild-plugin@0.22.4(@lynx-js/react@0.116.3(@lynx-js/types@3.7.0)(@types/react@19.3.0))(@lynx-js/rspeedy@0.19.0(@rspack/core@2.3.3(@swc/helpers@0.5.24))(@types/node@25.9.6)(core-js@3.47.0)(csso@5.0.5)(esbuild@0.27.3)(tslib@2.8.1)(typescript@6.0.3))(@rsbuild/core@1.7.5)(csso@5.0.5)(esbuild@0.27.3)(tslib@2.8.1)':
+  '@lynx-js/react-rsbuild-plugin@0.22.5(@lynx-js/react@0.116.3(@lynx-js/types@3.7.0)(@types/react@19.3.0))(@lynx-js/rspeedy@0.19.0(@rspack/core@2.3.3(@swc/helpers@0.5.24))(@types/node@25.9.6)(core-js@3.47.0)(csso@5.0.5)(esbuild@0.27.3)(tslib@2.8.1)(typescript@6.0.3))(@rsbuild/core@1.7.5)(csso@5.0.5)(esbuild@0.27.3)(tslib@2.8.1)':
     dependencies:
-      '@lynx-js/css-extract-webpack-plugin': 0.11.2(@lynx-js/template-webpack-plugin@0.16.9(tslib@2.8.1))
-      '@lynx-js/react-alias-rsbuild-plugin': 0.22.4(@lynx-js/react@0.116.3(@lynx-js/types@3.7.0)(@types/react@19.3.0))(@lynx-js/rspeedy@0.19.0(@rspack/core@2.3.3(@swc/helpers@0.5.24))(@types/node@25.9.6)(core-js@3.47.0)(csso@5.0.5)(esbuild@0.27.3)(tslib@2.8.1)(typescript@6.0.3))(@rsbuild/core@1.7.5)
-      '@lynx-js/react-refresh-webpack-plugin': 0.4.7(@lynx-js/react-webpack-plugin@0.15.2(@lynx-js/react@0.116.3(@lynx-js/types@3.7.0)(@types/react@19.3.0))(@lynx-js/template-webpack-plugin@0.16.9(tslib@2.8.1)))
-      '@lynx-js/react-webpack-plugin': 0.15.2(@lynx-js/react@0.116.3(@lynx-js/types@3.7.0)(@types/react@19.3.0))(@lynx-js/template-webpack-plugin@0.16.9(tslib@2.8.1))
-      '@lynx-js/rsbuild-plugin': 0.2.0(@rsbuild/core@1.7.5)(csso@5.0.5)(esbuild@0.27.3)(tslib@2.8.1)
+      '@lynx-js/css-extract-webpack-plugin': 0.11.2(@lynx-js/template-webpack-plugin@0.16.10(tslib@2.8.1))
+      '@lynx-js/react-alias-rsbuild-plugin': 0.22.5(@lynx-js/react@0.116.3(@lynx-js/types@3.7.0)(@types/react@19.3.0))(@lynx-js/rspeedy@0.19.0(@rspack/core@2.3.3(@swc/helpers@0.5.24))(@types/node@25.9.6)(core-js@3.47.0)(csso@5.0.5)(esbuild@0.27.3)(tslib@2.8.1)(typescript@6.0.3))(@rsbuild/core@1.7.5)
+      '@lynx-js/react-refresh-webpack-plugin': 0.4.7(@lynx-js/react-webpack-plugin@0.15.3(@lynx-js/react@0.116.3(@lynx-js/types@3.7.0)(@types/react@19.3.0))(@lynx-js/template-webpack-plugin@0.16.10(tslib@2.8.1)))
+      '@lynx-js/react-webpack-plugin': 0.15.3(@lynx-js/react@0.116.3(@lynx-js/types@3.7.0)(@types/react@19.3.0))(@lynx-js/template-webpack-plugin@0.16.10(tslib@2.8.1))
+      '@lynx-js/rsbuild-plugin': 0.2.1(@rsbuild/core@1.7.5)(csso@5.0.5)(esbuild@0.27.3)(tslib@2.8.1)
       '@lynx-js/runtime-config-webpack-plugin': 0.0.3
       '@lynx-js/runtime-wrapper-webpack-plugin': 0.2.6
-      '@lynx-js/template-webpack-plugin': 0.16.9(tslib@2.8.1)
+      '@lynx-js/template-webpack-plugin': 0.16.10(tslib@2.8.1)
       '@lynx-js/use-sync-external-store': 1.5.0(@lynx-js/react@0.116.3(@lynx-js/types@3.7.0)(@types/react@19.3.0))
       background-only: 0.0.1
       tiny-invariant: 1.3.3
@@ -4345,10 +4361,10 @@ snapshots:
       - tslib
       - webpack
 
-  '@lynx-js/react-webpack-plugin@0.15.2(@lynx-js/react@0.116.3(@lynx-js/types@3.7.0)(@types/react@19.3.0))(@lynx-js/template-webpack-plugin@0.16.9(tslib@2.8.1))':
+  '@lynx-js/react-webpack-plugin@0.15.3(@lynx-js/react@0.116.3(@lynx-js/types@3.7.0)(@types/react@19.3.0))(@lynx-js/template-webpack-plugin@0.16.10(tslib@2.8.1))':
     dependencies:
       '@lynx-js/debug-metadata': 0.1.0
-      '@lynx-js/template-webpack-plugin': 0.16.9(tslib@2.8.1)
+      '@lynx-js/template-webpack-plugin': 0.16.10(tslib@2.8.1)
       '@lynx-js/webpack-runtime-globals': 0.0.9
       tiny-invariant: 1.3.3
     optionalDependencies:
@@ -4360,31 +4376,6 @@ snapshots:
       preact: '@hongzhiyuan/preact@10.28.0-fc4af453'
     optionalDependencies:
       '@lynx-js/types': 3.7.0
-
-  '@lynx-js/rsbuild-plugin@0.2.0(@rsbuild/core@1.7.5)(csso@5.0.5)(esbuild@0.27.3)(tslib@2.8.1)':
-    dependencies:
-      '@lynx-js/cache-events-webpack-plugin': 0.2.4
-      '@lynx-js/chunk-loading-webpack-plugin': 0.4.3
-      '@lynx-js/debug-metadata-rsbuild-plugin': 0.2.3(@rsbuild/core@1.7.5)
-      '@lynx-js/runtime-wrapper-webpack-plugin': 0.2.6
-      '@lynx-js/template-webpack-plugin': 0.16.9(tslib@2.8.1)
-      '@lynx-js/web-rsbuild-server-middleware': 0.26.9
-      '@lynx-js/webpack-dev-transport': 0.4.1
-      '@lynx-js/websocket': 0.0.4
-      '@rsbuild/plugin-css-minimizer': 2.0.1(@rsbuild/core@1.7.5)(csso@5.0.5)(esbuild@0.27.3)
-    optionalDependencies:
-      '@rsbuild/core': 1.7.5
-    transitivePeerDependencies:
-      - '@lynx-js/animax'
-      - '@lynx-js/lynx-core'
-      - '@parcel/css'
-      - '@swc/css'
-      - clean-css
-      - csso
-      - esbuild
-      - lightningcss
-      - tslib
-      - webpack
 
   '@lynx-js/rsbuild-plugin@0.2.0(@rsbuild/core@2.3.3(core-js@3.47.0))(csso@5.0.5)(esbuild@0.27.3)(tslib@2.8.1)':
     dependencies:
@@ -4399,6 +4390,31 @@ snapshots:
       '@rsbuild/plugin-css-minimizer': 2.0.1(@rsbuild/core@2.3.3(core-js@3.47.0))(csso@5.0.5)(esbuild@0.27.3)
     optionalDependencies:
       '@rsbuild/core': 2.3.3(core-js@3.47.0)
+    transitivePeerDependencies:
+      - '@lynx-js/animax'
+      - '@lynx-js/lynx-core'
+      - '@parcel/css'
+      - '@swc/css'
+      - clean-css
+      - csso
+      - esbuild
+      - lightningcss
+      - tslib
+      - webpack
+
+  '@lynx-js/rsbuild-plugin@0.2.1(@rsbuild/core@1.7.5)(csso@5.0.5)(esbuild@0.27.3)(tslib@2.8.1)':
+    dependencies:
+      '@lynx-js/cache-events-webpack-plugin': 0.2.4
+      '@lynx-js/chunk-loading-webpack-plugin': 0.4.3
+      '@lynx-js/debug-metadata-rsbuild-plugin': 0.2.3(@rsbuild/core@1.7.5)
+      '@lynx-js/runtime-wrapper-webpack-plugin': 0.2.6
+      '@lynx-js/template-webpack-plugin': 0.16.10(tslib@2.8.1)
+      '@lynx-js/web-rsbuild-server-middleware': 0.27.0
+      '@lynx-js/webpack-dev-transport': 0.4.1
+      '@lynx-js/websocket': 0.0.4
+      '@rsbuild/plugin-css-minimizer': 2.0.1(@rsbuild/core@1.7.5)(csso@5.0.5)(esbuild@0.27.3)
+    optionalDependencies:
+      '@rsbuild/core': 1.7.5
     transitivePeerDependencies:
       - '@lynx-js/animax'
       - '@lynx-js/lynx-core'
@@ -4443,6 +4459,22 @@ snapshots:
       '@lynx-js/webpack-runtime-globals': 0.0.9
 
   '@lynx-js/tasm@0.0.49': {}
+
+  '@lynx-js/template-webpack-plugin@0.16.10(tslib@2.8.1)':
+    dependencies:
+      '@jridgewell/trace-mapping': 0.3.31
+      '@lynx-js/css-serializer': 0.1.9
+      '@lynx-js/tasm': 0.0.49
+      '@lynx-js/web-core': 0.27.0(@lynx-js/lynx-core@0.1.3)(tslib@2.8.1)
+      '@lynx-js/webpack-runtime-globals': 0.0.9
+      '@rspack/lite-tapable': 1.3.0
+      css-tree: 3.2.1
+      object.groupby: 1.0.3
+      tinypool: 2.2.0
+    transitivePeerDependencies:
+      - '@lynx-js/animax'
+      - '@lynx-js/lynx-core'
+      - tslib
 
   '@lynx-js/template-webpack-plugin@0.16.9(tslib@2.8.1)':
     dependencies:
@@ -4502,6 +4534,8 @@ snapshots:
       tslib: 2.8.1
 
   '@lynx-js/web-rsbuild-server-middleware@0.26.9': {}
+
+  '@lynx-js/web-rsbuild-server-middleware@0.27.0': {}
 
   '@lynx-js/web-worker-rpc@0.26.9': {}
 
@@ -5510,16 +5544,16 @@ snapshots:
     dependencies:
       uncrypto: 0.1.3
 
-  css-declaration-sorter@7.4.0(postcss@8.5.0):
+  css-declaration-sorter@7.4.0(postcss@8.5.28):
     dependencies:
-      postcss: 8.5.0
+      postcss: 8.5.28
 
   css-minimizer-webpack-plugin@8.0.0(csso@5.0.5)(esbuild@0.27.3):
     dependencies:
       '@jridgewell/trace-mapping': 0.3.31
-      cssnano: 7.1.9(postcss@8.5.0)
+      cssnano: 7.1.9(postcss@8.5.28)
       jest-worker: 30.5.1
-      postcss: 8.5.0
+      postcss: 8.5.28
       schema-utils: 4.4.0
       serialize-javascript: 7.1.1
     optionalDependencies:
@@ -5548,49 +5582,49 @@ snapshots:
 
   cssesc@3.0.0: {}
 
-  cssnano-preset-default@7.0.17(postcss@8.5.0):
+  cssnano-preset-default@7.0.17(postcss@8.5.28):
     dependencies:
       browserslist: 4.28.9
-      css-declaration-sorter: 7.4.0(postcss@8.5.0)
-      cssnano-utils: 5.0.3(postcss@8.5.0)
-      postcss: 8.5.0
-      postcss-calc: 10.1.1(postcss@8.5.0)
-      postcss-colormin: 7.0.10(postcss@8.5.0)
-      postcss-convert-values: 7.0.12(postcss@8.5.0)
-      postcss-discard-comments: 7.0.8(postcss@8.5.0)
-      postcss-discard-duplicates: 7.0.4(postcss@8.5.0)
-      postcss-discard-empty: 7.0.3(postcss@8.5.0)
-      postcss-discard-overridden: 7.0.3(postcss@8.5.0)
-      postcss-merge-longhand: 7.0.7(postcss@8.5.0)
-      postcss-merge-rules: 7.0.11(postcss@8.5.0)
-      postcss-minify-font-values: 7.0.3(postcss@8.5.0)
-      postcss-minify-gradients: 7.0.5(postcss@8.5.0)
-      postcss-minify-params: 7.0.9(postcss@8.5.0)
-      postcss-minify-selectors: 7.1.2(postcss@8.5.0)
-      postcss-normalize-charset: 7.0.3(postcss@8.5.0)
-      postcss-normalize-display-values: 7.0.3(postcss@8.5.0)
-      postcss-normalize-positions: 7.0.4(postcss@8.5.0)
-      postcss-normalize-repeat-style: 7.0.4(postcss@8.5.0)
-      postcss-normalize-string: 7.0.3(postcss@8.5.0)
-      postcss-normalize-timing-functions: 7.0.3(postcss@8.5.0)
-      postcss-normalize-unicode: 7.0.9(postcss@8.5.0)
-      postcss-normalize-url: 7.0.3(postcss@8.5.0)
-      postcss-normalize-whitespace: 7.0.3(postcss@8.5.0)
-      postcss-ordered-values: 7.0.4(postcss@8.5.0)
-      postcss-reduce-initial: 7.0.9(postcss@8.5.0)
-      postcss-reduce-transforms: 7.0.3(postcss@8.5.0)
-      postcss-svgo: 7.1.3(postcss@8.5.0)
-      postcss-unique-selectors: 7.0.7(postcss@8.5.0)
+      css-declaration-sorter: 7.4.0(postcss@8.5.28)
+      cssnano-utils: 5.0.3(postcss@8.5.28)
+      postcss: 8.5.28
+      postcss-calc: 10.1.1(postcss@8.5.28)
+      postcss-colormin: 7.0.10(postcss@8.5.28)
+      postcss-convert-values: 7.0.12(postcss@8.5.28)
+      postcss-discard-comments: 7.0.8(postcss@8.5.28)
+      postcss-discard-duplicates: 7.0.4(postcss@8.5.28)
+      postcss-discard-empty: 7.0.3(postcss@8.5.28)
+      postcss-discard-overridden: 7.0.3(postcss@8.5.28)
+      postcss-merge-longhand: 7.0.7(postcss@8.5.28)
+      postcss-merge-rules: 7.0.11(postcss@8.5.28)
+      postcss-minify-font-values: 7.0.3(postcss@8.5.28)
+      postcss-minify-gradients: 7.0.5(postcss@8.5.28)
+      postcss-minify-params: 7.0.9(postcss@8.5.28)
+      postcss-minify-selectors: 7.1.2(postcss@8.5.28)
+      postcss-normalize-charset: 7.0.3(postcss@8.5.28)
+      postcss-normalize-display-values: 7.0.3(postcss@8.5.28)
+      postcss-normalize-positions: 7.0.4(postcss@8.5.28)
+      postcss-normalize-repeat-style: 7.0.4(postcss@8.5.28)
+      postcss-normalize-string: 7.0.3(postcss@8.5.28)
+      postcss-normalize-timing-functions: 7.0.3(postcss@8.5.28)
+      postcss-normalize-unicode: 7.0.9(postcss@8.5.28)
+      postcss-normalize-url: 7.0.3(postcss@8.5.28)
+      postcss-normalize-whitespace: 7.0.3(postcss@8.5.28)
+      postcss-ordered-values: 7.0.4(postcss@8.5.28)
+      postcss-reduce-initial: 7.0.9(postcss@8.5.28)
+      postcss-reduce-transforms: 7.0.3(postcss@8.5.28)
+      postcss-svgo: 7.1.3(postcss@8.5.28)
+      postcss-unique-selectors: 7.0.7(postcss@8.5.28)
 
-  cssnano-utils@5.0.3(postcss@8.5.0):
+  cssnano-utils@5.0.3(postcss@8.5.28):
     dependencies:
-      postcss: 8.5.0
+      postcss: 8.5.28
 
-  cssnano@7.1.9(postcss@8.5.0):
+  cssnano@7.1.9(postcss@8.5.28):
     dependencies:
-      cssnano-preset-default: 7.0.17(postcss@8.5.0)
+      cssnano-preset-default: 7.0.17(postcss@8.5.28)
       lilconfig: 3.1.3
-      postcss: 8.5.0
+      postcss: 8.5.28
 
   csso@5.0.5:
     dependencies:
@@ -6246,42 +6280,42 @@ snapshots:
 
   possible-typed-array-names@1.1.0: {}
 
-  postcss-calc@10.1.1(postcss@8.5.0):
+  postcss-calc@10.1.1(postcss@8.5.28):
     dependencies:
-      postcss: 8.5.0
+      postcss: 8.5.28
       postcss-selector-parser: 7.1.6
       postcss-value-parser: 4.2.0
 
-  postcss-colormin@7.0.10(postcss@8.5.0):
+  postcss-colormin@7.0.10(postcss@8.5.28):
     dependencies:
       '@colordx/core': 5.8.0
       browserslist: 4.28.9
       caniuse-api: 3.0.0
-      postcss: 8.5.0
+      postcss: 8.5.28
       postcss-value-parser: 4.2.0
 
-  postcss-convert-values@7.0.12(postcss@8.5.0):
+  postcss-convert-values@7.0.12(postcss@8.5.28):
     dependencies:
       browserslist: 4.28.9
-      postcss: 8.5.0
+      postcss: 8.5.28
       postcss-value-parser: 4.2.0
 
-  postcss-discard-comments@7.0.8(postcss@8.5.0):
+  postcss-discard-comments@7.0.8(postcss@8.5.28):
     dependencies:
-      postcss: 8.5.0
+      postcss: 8.5.28
       postcss-selector-parser: 7.1.6
 
-  postcss-discard-duplicates@7.0.4(postcss@8.5.0):
+  postcss-discard-duplicates@7.0.4(postcss@8.5.28):
     dependencies:
-      postcss: 8.5.0
+      postcss: 8.5.28
 
-  postcss-discard-empty@7.0.3(postcss@8.5.0):
+  postcss-discard-empty@7.0.3(postcss@8.5.28):
     dependencies:
-      postcss: 8.5.0
+      postcss: 8.5.28
 
-  postcss-discard-overridden@7.0.3(postcss@8.5.0):
+  postcss-discard-overridden@7.0.3(postcss@8.5.28):
     dependencies:
-      postcss: 8.5.0
+      postcss: 8.5.28
 
   postcss-load-config@6.0.1(jiti@2.6.1)(postcss@8.5.0):
     dependencies:
@@ -6290,107 +6324,107 @@ snapshots:
       jiti: 2.6.1
       postcss: 8.5.0
 
-  postcss-merge-longhand@7.0.7(postcss@8.5.0):
+  postcss-merge-longhand@7.0.7(postcss@8.5.28):
     dependencies:
-      postcss: 8.5.0
+      postcss: 8.5.28
       postcss-value-parser: 4.2.0
-      stylehacks: 7.0.11(postcss@8.5.0)
+      stylehacks: 7.0.11(postcss@8.5.28)
 
-  postcss-merge-rules@7.0.11(postcss@8.5.0):
+  postcss-merge-rules@7.0.11(postcss@8.5.28):
     dependencies:
       browserslist: 4.28.9
       caniuse-api: 3.0.0
-      cssnano-utils: 5.0.3(postcss@8.5.0)
-      postcss: 8.5.0
+      cssnano-utils: 5.0.3(postcss@8.5.28)
+      postcss: 8.5.28
       postcss-selector-parser: 7.1.6
 
-  postcss-minify-font-values@7.0.3(postcss@8.5.0):
+  postcss-minify-font-values@7.0.3(postcss@8.5.28):
     dependencies:
-      postcss: 8.5.0
+      postcss: 8.5.28
       postcss-value-parser: 4.2.0
 
-  postcss-minify-gradients@7.0.5(postcss@8.5.0):
+  postcss-minify-gradients@7.0.5(postcss@8.5.28):
     dependencies:
       '@colordx/core': 5.8.0
-      cssnano-utils: 5.0.3(postcss@8.5.0)
-      postcss: 8.5.0
+      cssnano-utils: 5.0.3(postcss@8.5.28)
+      postcss: 8.5.28
       postcss-value-parser: 4.2.0
 
-  postcss-minify-params@7.0.9(postcss@8.5.0):
+  postcss-minify-params@7.0.9(postcss@8.5.28):
     dependencies:
       browserslist: 4.28.9
-      cssnano-utils: 5.0.3(postcss@8.5.0)
-      postcss: 8.5.0
+      cssnano-utils: 5.0.3(postcss@8.5.28)
+      postcss: 8.5.28
       postcss-value-parser: 4.2.0
 
-  postcss-minify-selectors@7.1.2(postcss@8.5.0):
+  postcss-minify-selectors@7.1.2(postcss@8.5.28):
     dependencies:
       browserslist: 4.28.9
       caniuse-api: 3.0.0
       cssesc: 3.0.0
-      postcss: 8.5.0
+      postcss: 8.5.28
       postcss-selector-parser: 7.1.6
 
-  postcss-normalize-charset@7.0.3(postcss@8.5.0):
+  postcss-normalize-charset@7.0.3(postcss@8.5.28):
     dependencies:
-      postcss: 8.5.0
+      postcss: 8.5.28
 
-  postcss-normalize-display-values@7.0.3(postcss@8.5.0):
+  postcss-normalize-display-values@7.0.3(postcss@8.5.28):
     dependencies:
-      postcss: 8.5.0
+      postcss: 8.5.28
       postcss-value-parser: 4.2.0
 
-  postcss-normalize-positions@7.0.4(postcss@8.5.0):
+  postcss-normalize-positions@7.0.4(postcss@8.5.28):
     dependencies:
-      postcss: 8.5.0
+      postcss: 8.5.28
       postcss-value-parser: 4.2.0
 
-  postcss-normalize-repeat-style@7.0.4(postcss@8.5.0):
+  postcss-normalize-repeat-style@7.0.4(postcss@8.5.28):
     dependencies:
-      postcss: 8.5.0
+      postcss: 8.5.28
       postcss-value-parser: 4.2.0
 
-  postcss-normalize-string@7.0.3(postcss@8.5.0):
+  postcss-normalize-string@7.0.3(postcss@8.5.28):
     dependencies:
-      postcss: 8.5.0
+      postcss: 8.5.28
       postcss-value-parser: 4.2.0
 
-  postcss-normalize-timing-functions@7.0.3(postcss@8.5.0):
+  postcss-normalize-timing-functions@7.0.3(postcss@8.5.28):
     dependencies:
-      postcss: 8.5.0
+      postcss: 8.5.28
       postcss-value-parser: 4.2.0
 
-  postcss-normalize-unicode@7.0.9(postcss@8.5.0):
+  postcss-normalize-unicode@7.0.9(postcss@8.5.28):
     dependencies:
       browserslist: 4.28.9
-      postcss: 8.5.0
+      postcss: 8.5.28
       postcss-value-parser: 4.2.0
 
-  postcss-normalize-url@7.0.3(postcss@8.5.0):
+  postcss-normalize-url@7.0.3(postcss@8.5.28):
     dependencies:
-      postcss: 8.5.0
+      postcss: 8.5.28
       postcss-value-parser: 4.2.0
 
-  postcss-normalize-whitespace@7.0.3(postcss@8.5.0):
+  postcss-normalize-whitespace@7.0.3(postcss@8.5.28):
     dependencies:
-      postcss: 8.5.0
+      postcss: 8.5.28
       postcss-value-parser: 4.2.0
 
-  postcss-ordered-values@7.0.4(postcss@8.5.0):
+  postcss-ordered-values@7.0.4(postcss@8.5.28):
     dependencies:
-      cssnano-utils: 5.0.3(postcss@8.5.0)
-      postcss: 8.5.0
+      cssnano-utils: 5.0.3(postcss@8.5.28)
+      postcss: 8.5.28
       postcss-value-parser: 4.2.0
 
-  postcss-reduce-initial@7.0.9(postcss@8.5.0):
+  postcss-reduce-initial@7.0.9(postcss@8.5.28):
     dependencies:
       browserslist: 4.28.9
       caniuse-api: 3.0.0
-      postcss: 8.5.0
+      postcss: 8.5.28
 
-  postcss-reduce-transforms@7.0.3(postcss@8.5.0):
+  postcss-reduce-transforms@7.0.3(postcss@8.5.28):
     dependencies:
-      postcss: 8.5.0
+      postcss: 8.5.28
       postcss-value-parser: 4.2.0
 
   postcss-selector-parser@7.1.6:
@@ -6398,15 +6432,15 @@ snapshots:
       cssesc: 3.0.0
       util-deprecate: 1.0.2
 
-  postcss-svgo@7.1.3(postcss@8.5.0):
+  postcss-svgo@7.1.3(postcss@8.5.28):
     dependencies:
-      postcss: 8.5.0
+      postcss: 8.5.28
       postcss-value-parser: 4.2.0
       svgo: 4.1.0
 
-  postcss-unique-selectors@7.0.7(postcss@8.5.0):
+  postcss-unique-selectors@7.0.7(postcss@8.5.28):
     dependencies:
-      postcss: 8.5.0
+      postcss: 8.5.28
       postcss-selector-parser: 7.1.6
 
   postcss-value-parser@4.2.0: {}
@@ -6708,10 +6742,10 @@ snapshots:
     dependencies:
       safe-buffer: 5.2.1
 
-  stylehacks@7.0.11(postcss@8.5.0):
+  stylehacks@7.0.11(postcss@8.5.28):
     dependencies:
       browserslist: 4.28.9
-      postcss: 8.5.0
+      postcss: 8.5.28
       postcss-selector-parser: 7.1.6
 
   supports-color@7.2.0:
