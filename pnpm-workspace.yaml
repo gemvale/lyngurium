@@ -22,7 +22,7 @@ catalogs:
         ammolite: ~0.1.4
         # rspack
         "@rsbuild/core": ^1.7.0
-        "@rslib/core": ~1.1.1
+        "@rslib/core": ~1.1.2
         # vite
         vitest: ^5.1.2
         vite-tsconfig-paths: ^6.1.0
