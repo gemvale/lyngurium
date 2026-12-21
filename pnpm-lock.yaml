@@ -181,8 +181,8 @@ importers:
   templates/lynx-web:
     dependencies:
       '@lynx-js/web-core':
-        specifier: ~0.30.0
-        version: 0.30.0(@lynx-js/lynx-core@0.1.3)(tslib@2.8.1)
+        specifier: ~0.31.0
+        version: 0.31.0(@lynx-js/lynx-core@0.1.3)(tslib@2.8.1)
       '@lynx-js/web-elements':
         specifier: ~0.12.22
         version: 0.12.22(tslib@2.8.1)
@@ -801,9 +801,6 @@ packages:
   '@lynx-js/lynx-xml@0.2.0':
     resolution: {integrity: sha512-7bAO+8BuKBF+ucd/JJzfgBcADA0ZV3ItS1Xqo7lgGj2oAmL5QHgvYXOYvm+B0dEd2HEi1ZZQBE9TZohk8XcV0w==}
 
-  '@lynx-js/lynx-xml@0.3.0':
-    resolution: {integrity: sha512-ud+Rz2E1le25zKgKN9Lotm6sZ7zHh0AgP22VgAzi8m+I7kUMQaLEWdNAYNsG97O4ArKnx4ZcxAcut5QPjEl69g==}
-
   '@lynx-js/lynx-xml@0.4.0':
     resolution: {integrity: sha512-fbU6oV0qw+B/t29RC2NFdNds72H8mzIsy0T18PK2fKTUo5fVnogtx8qKVXdQDZ2F97cMeSOtdTw5h7Zszk1RRw==}
     engines: {node: '>=20.19.0'}
@@ -958,20 +955,6 @@ packages:
       tslib:
         optional: true
 
-  '@lynx-js/web-core@0.30.0':
-    resolution: {integrity: sha512-JaJ++14b9g28FLUJwzQTSOldggH3VVFlD2cNt5FtOtDVSQtHvjPa1SsHGrWtBvebRBLr2MAWMZNGN9UEWmAruA==}
-    peerDependencies:
-      '@lynx-js/animax': 0.1.0-alpha.0
-      '@lynx-js/lynx-core': 0.1.4
-      tslib: ^2.5.0
-    peerDependenciesMeta:
-      '@lynx-js/animax':
-        optional: true
-      '@lynx-js/lynx-core':
-        optional: true
-      tslib:
-        optional: true
-
   '@lynx-js/web-core@0.31.0':
     resolution: {integrity: sha512-RKA8pF8mhhw00TLaxavj8xinCdHu6rK9EHA6xlS9egsW6KOg6wexJ8KTb6Nnc/2uiRNMLLEQED+3M8KgfXgZ+w==}
     peerDependencies:
@@ -999,9 +982,6 @@ packages:
 
   '@lynx-js/web-worker-rpc@0.29.0':
     resolution: {integrity: sha512-aemT0Syu4bqWUPviGnhqGbepimWdxT7NWatGUivayH0Bu0bn7dkc07mTIvL7tcpupjLa1m3lugGRpF3sqGHgQA==}
-
-  '@lynx-js/web-worker-rpc@0.30.0':
-    resolution: {integrity: sha512-2Jy3FRetFKeD3QXmTgrLWR6PQYml8h9eAzxnVmYUOf0kQyLOQJ1vGVVK3Bt3fNMTI9EmnFnmy2M07EMBklr8sw==}
 
   '@lynx-js/web-worker-rpc@0.31.0':
     resolution: {integrity: sha512-DHHO/hc5UXcBiii53Clg1AVQpjx7I9gsHgOagTsQUzplbDrXDm/ccRTSz+xLt6z0KnoffBuLawsf17PK0KDglQ==}
@@ -4262,8 +4242,6 @@ snapshots:
 
   '@lynx-js/lynx-xml@0.2.0': {}
 
-  '@lynx-js/lynx-xml@0.3.0': {}
-
   '@lynx-js/lynx-xml@0.4.0':
     dependencies:
       entities: 8.1.0
@@ -4446,7 +4424,7 @@ snapshots:
       '@jridgewell/trace-mapping': 0.3.31
       '@lynx-js/css-serializer': 0.1.10
       '@lynx-js/tasm': 0.0.58
-      '@lynx-js/web-core': 0.31.0(tslib@2.8.1)
+      '@lynx-js/web-core': 0.31.0(@lynx-js/lynx-core@0.1.3)(tslib@2.8.1)
       '@lynx-js/webpack-runtime-globals': 0.0.10
       '@rspack/lite-tapable': 1.3.0
       css-tree: 3.2.1
@@ -4474,18 +4452,7 @@ snapshots:
     optionalDependencies:
       tslib: 2.8.1
 
-  '@lynx-js/web-core@0.30.0(@lynx-js/lynx-core@0.1.3)(tslib@2.8.1)':
-    dependencies:
-      '@lynx-js/css-serializer': 0.1.9
-      '@lynx-js/lynx-xml': 0.3.0
-      '@lynx-js/web-elements': 0.12.22(tslib@2.8.1)
-      '@lynx-js/web-worker-rpc': 0.30.0
-      wasm-feature-detect: 1.9.0
-    optionalDependencies:
-      '@lynx-js/lynx-core': 0.1.3
-      tslib: 2.8.1
-
-  '@lynx-js/web-core@0.31.0(tslib@2.8.1)':
+  '@lynx-js/web-core@0.31.0(@lynx-js/lynx-core@0.1.3)(tslib@2.8.1)':
     dependencies:
       '@lynx-js/css-serializer': 0.1.10
       '@lynx-js/lynx-xml': 0.4.0
@@ -4493,6 +4460,7 @@ snapshots:
       '@lynx-js/web-worker-rpc': 0.31.0
       wasm-feature-detect: 1.9.0
     optionalDependencies:
+      '@lynx-js/lynx-core': 0.1.3
       tslib: 2.8.1
 
   '@lynx-js/web-elements@0.12.22(tslib@2.8.1)':
@@ -4506,8 +4474,6 @@ snapshots:
   '@lynx-js/web-rsbuild-server-middleware@0.31.0': {}
 
   '@lynx-js/web-worker-rpc@0.29.0': {}
-
-  '@lynx-js/web-worker-rpc@0.30.0': {}
 
   '@lynx-js/web-worker-rpc@0.31.0': {}
 
