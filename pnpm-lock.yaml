@@ -65,10 +65,10 @@ importers:
         version: 0.3.2(@biomejs/biome@2.6.11)
       '@apst/tsconfig':
         specifier: ~1.0.0
-        version: 1.0.0(typescript@6.0.3)
+        version: 1.0.0(typescript@7.1.2)
       '@apst/tsdown':
         specifier: ~0.6.0
-        version: 0.6.0(tsdown@0.23.10(typescript@6.0.3))
+        version: 0.6.0(tsdown@0.23.10(typescript@7.1.2))
       '@biomejs/biome':
         specifier: ^2.6.11
         version: 2.6.11
@@ -80,10 +80,10 @@ importers:
         version: 7.0.0-dev.20260707.2
       tsdown:
         specifier: ~0.23.10
-        version: 0.23.10(typescript@6.0.3)
+        version: 0.23.10(typescript@7.1.2)
       typescript:
-        specifier: ^6.0.3
-        version: 6.0.3
+        specifier: ^7.1.2
+        version: 7.1.2
 
   packages/lynx:
     dependencies:
@@ -104,10 +104,10 @@ importers:
     dependencies:
       '@ammolite/integration':
         specifier: catalog:dep
-        version: 0.1.4(picomatch@4.0.7)(rollup@4.59.0)(typescript@6.0.3)
+        version: 0.1.4(picomatch@4.0.7)(rollup@4.59.0)(typescript@7.1.2)
       '@ammolite/postcss':
         specifier: catalog:dep
-        version: 0.1.4(picomatch@4.0.7)(postcss@8.5.0)(rollup@4.59.0)(typescript@6.0.3)
+        version: 0.1.4(picomatch@4.0.7)(postcss@8.5.0)(rollup@4.59.0)(typescript@7.1.2)
       ts-vista:
         specifier: catalog:dep
         version: 0.2.3
@@ -120,10 +120,10 @@ importers:
     dependencies:
       '@ammolite/integration':
         specifier: catalog:dep
-        version: 0.1.4(picomatch@4.0.7)(rollup@4.59.0)(typescript@6.0.3)
+        version: 0.1.4(picomatch@4.0.7)(rollup@4.59.0)(typescript@7.1.2)
       '@ammolite/rsbuild':
         specifier: catalog:dep
-        version: 0.1.4(@rsbuild/core@1.7.0)(@rspack/core@1.7.0(@swc/helpers@0.5.24))(picomatch@4.0.7)(rollup@4.59.0)(typescript@6.0.3)(vite@7.3.1(@types/node@25.9.6)(jiti@2.6.1))
+        version: 0.1.4(@rsbuild/core@1.7.0)(@rspack/core@1.7.0(@swc/helpers@0.5.24))(picomatch@4.0.7)(rollup@4.59.0)(typescript@7.1.2)(vite@7.3.1(@types/node@25.9.6)(jiti@2.6.1))
       ts-vista:
         specifier: catalog:dep
         version: 0.2.3
@@ -155,13 +155,13 @@ importers:
         version: 5.0.1
       '@lynx-js/qrcode-rsbuild-plugin':
         specifier: ~0.7.6
-        version: 0.7.6(@lynx-js/rspeedy@0.19.5(@rspack/core@2.3.7(@swc/helpers@0.5.24))(@types/node@25.9.6)(core-js@3.47.0)(csso@5.0.5)(esbuild@0.27.3)(tslib@2.8.1)(typescript@6.0.3))(@rsbuild/core@1.7.5)
+        version: 0.7.6(@lynx-js/rspeedy@0.19.5(@rspack/core@2.3.7(@swc/helpers@0.5.24))(@types/node@25.9.6)(core-js@3.47.0)(csso@5.0.5)(esbuild@0.27.3)(tslib@2.8.1)(typescript@7.1.2))(@rsbuild/core@1.7.5)
       '@lynx-js/react-rsbuild-plugin':
         specifier: ~0.22.9
-        version: 0.22.9(@lynx-js/react@0.116.3(@lynx-js/types@3.7.0)(@types/react@19.3.0))(@lynx-js/rspeedy@0.19.5(@rspack/core@2.3.7(@swc/helpers@0.5.24))(@types/node@25.9.6)(core-js@3.47.0)(csso@5.0.5)(esbuild@0.27.3)(tslib@2.8.1)(typescript@6.0.3))(@rsbuild/core@1.7.5)(csso@5.0.5)(esbuild@0.27.3)(tslib@2.8.1)
+        version: 0.22.9(@lynx-js/react@0.116.3(@lynx-js/types@3.7.0)(@types/react@19.3.0))(@lynx-js/rspeedy@0.19.5(@rspack/core@2.3.7(@swc/helpers@0.5.24))(@types/node@25.9.6)(core-js@3.47.0)(csso@5.0.5)(esbuild@0.27.3)(tslib@2.8.1)(typescript@7.1.2))(@rsbuild/core@1.7.5)(csso@5.0.5)(esbuild@0.27.3)(tslib@2.8.1)
       '@lynx-js/rspeedy':
         specifier: ~0.19.5
-        version: 0.19.5(@rspack/core@2.3.7(@swc/helpers@0.5.24))(@types/node@25.9.6)(core-js@3.47.0)(csso@5.0.5)(esbuild@0.27.3)(tslib@2.8.1)(typescript@6.0.3)
+        version: 0.19.5(@rspack/core@2.3.7(@swc/helpers@0.5.24))(@types/node@25.9.6)(core-js@3.47.0)(csso@5.0.5)(esbuild@0.27.3)(tslib@2.8.1)(typescript@7.1.2)
       '@lynx-js/types':
         specifier: ^3.6.0
         version: 3.7.0
@@ -170,7 +170,7 @@ importers:
         version: 1.7.5
       '@rsbuild/plugin-type-check':
         specifier: ^2.0.0
-        version: 2.0.0(@rsbuild/core@1.7.5)(@rspack/core@2.3.7(@swc/helpers@0.5.24))(typescript@6.0.3)
+        version: 2.0.0(@rsbuild/core@1.7.5)(@rspack/core@2.3.7(@swc/helpers@0.5.24))(typescript@7.1.2)
       '@types/react':
         specifier: ^19.3.0
         version: 19.3.0
@@ -223,10 +223,10 @@ importers:
         version: link:../../plugins/rsbuild
       '@rslib/core':
         specifier: catalog:dep
-        version: 1.1.3(core-js@3.47.0)(typescript@6.0.3)
+        version: 1.1.3(core-js@3.47.0)(typescript@7.1.2)
       vite-tsconfig-paths:
         specifier: catalog:dep
-        version: 6.1.1(supports-color@8.1.1)(typescript@6.0.3)(vite@7.3.1(@types/node@25.9.6)(jiti@2.6.1))
+        version: 6.1.1(supports-color@8.1.1)(typescript@7.1.2)(vite@7.3.1(@types/node@25.9.6)(jiti@2.6.1))
       vitest:
         specifier: catalog:dep
         version: 5.1.2(@types/node@25.9.6)(vite@7.3.1(@types/node@25.9.6)(jiti@2.6.1))
@@ -245,10 +245,10 @@ importers:
         version: link:../../plugins/rsbuild
       '@rslib/core':
         specifier: catalog:dep
-        version: 1.1.3(core-js@3.47.0)(typescript@6.0.3)
+        version: 1.1.3(core-js@3.47.0)(typescript@7.1.2)
       vite-tsconfig-paths:
         specifier: catalog:dep
-        version: 6.1.1(supports-color@8.1.1)(typescript@6.0.3)(vite@7.3.1(@types/node@25.9.6)(jiti@2.6.1))
+        version: 6.1.1(supports-color@8.1.1)(typescript@7.1.2)(vite@7.3.1(@types/node@25.9.6)(jiti@2.6.1))
       vitest:
         specifier: catalog:dep
         version: 5.1.2(@types/node@25.9.6)(vite@7.3.1(@types/node@25.9.6)(jiti@2.6.1))
@@ -267,10 +267,10 @@ importers:
         version: link:../../plugins/rsbuild
       '@rslib/core':
         specifier: catalog:dep
-        version: 1.1.3(core-js@3.47.0)(typescript@6.0.3)
+        version: 1.1.3(core-js@3.47.0)(typescript@7.1.2)
       vite-tsconfig-paths:
         specifier: catalog:dep
-        version: 6.1.1(supports-color@8.1.1)(typescript@6.0.3)(vite@7.3.1(@types/node@25.9.6)(jiti@2.6.1))
+        version: 6.1.1(supports-color@8.1.1)(typescript@7.1.2)(vite@7.3.1(@types/node@25.9.6)(jiti@2.6.1))
       vitest:
         specifier: catalog:dep
         version: 5.1.2(@types/node@25.9.6)(vite@7.3.1(@types/node@25.9.6)(jiti@2.6.1))
@@ -1995,6 +1995,132 @@ packages:
     engines: {node: '>=16.20.0'}
     hasBin: true
 
+  '@typescript/typescript-aix-ppc64@7.1.2':
+    resolution: {integrity: sha512-YsNgZa+GznqU44qLeZgixR7cwSCJO9WHuI0bf7CtPV8Z1knfzy5kIU/I+P5b4BLtNNLyz6OAbDHLzCFN+jJLpg==}
+    engines: {node: '>=16.20.0'}
+    cpu: [ppc64]
+    os: [aix]
+
+  '@typescript/typescript-android-arm64@7.1.2':
+    resolution: {integrity: sha512-n2PyVOnlJtU4vqVxi2U3DknIcKjuGwGgXBiOjo3UOmF2isK3a14iZGTeNBjUZSGcmaU2t8OBuEXOtq3oPv5Iqw==}
+    engines: {node: '>=16.20.0'}
+    cpu: [arm64]
+    os: [android]
+
+  '@typescript/typescript-darwin-arm64@7.1.2':
+    resolution: {integrity: sha512-ROVgh8dtipoZEPF/9iT0KXjmSYYqEvJkE0lZ04hCOXuJM7aaZk/cqorkjTTxTg5flNNmgTkinIMKLso7xsqQAA==}
+    engines: {node: '>=16.20.0'}
+    cpu: [arm64]
+    os: [darwin]
+
+  '@typescript/typescript-darwin-x64@7.1.2':
+    resolution: {integrity: sha512-M6lYqP/RRk/R7qhC1/1w529Ta9j+xPmPC07VVqJffPRDcSeV6gapFu3z6kpjv8pt5D3ukjjonG7OZ+6laa4A9Q==}
+    engines: {node: '>=16.20.0'}
+    cpu: [x64]
+    os: [darwin]
+
+  '@typescript/typescript-freebsd-arm64@7.1.2':
+    resolution: {integrity: sha512-HwXqnoIqGZw5Tqkg6rErOfs2LSsvQDJ1+QwoPVVVlS5UI9mUIc0/h+yAO6guvSn4gg9RqfcvxP2kcIIV4CxGGw==}
+    engines: {node: '>=16.20.0'}
+    cpu: [arm64]
+    os: [freebsd]
+
+  '@typescript/typescript-freebsd-x64@7.1.2':
+    resolution: {integrity: sha512-rrb0b6dPAgqvLCu6/dz7+urwmnikpWlbo7f75GjZTL1yZzM0KTiDH3o+2uKorWW0U2+EoUHnzDxMKKWOFXB/0A==}
+    engines: {node: '>=16.20.0'}
+    cpu: [x64]
+    os: [freebsd]
+
+  '@typescript/typescript-linux-arm64@7.1.2':
+    resolution: {integrity: sha512-zq0kYEeJC23DfgGqh8muxOJEAhNxbWpsHpjz1iSex7sO7mX5tGZsLPmIGQO7IkJPQYNLxSQRX4FHpvH094uT1w==}
+    engines: {node: '>=16.20.0'}
+    cpu: [arm64]
+    os: [linux]
+
+  '@typescript/typescript-linux-arm@7.1.2':
+    resolution: {integrity: sha512-FyanH4+/SarhqHEKDgTEObfKxoIWAlyMCwU37gAoZY9S3Fz6IOttqXQzL4QWac2hGZglbLw8RWyNiDcU9gGO0Q==}
+    engines: {node: '>=16.20.0'}
+    cpu: [arm]
+    os: [linux]
+
+  '@typescript/typescript-linux-loong64@7.1.2':
+    resolution: {integrity: sha512-0KSGwfqibTsLMvWZ7Y7jqZNeGYLpi8ckcbW9Ucm9/nuyIrbo305TcQcpDw0Cr+Mq5+LNnCLyYBjAsqtOb9q13w==}
+    engines: {node: '>=16.20.0'}
+    cpu: [loong64]
+    os: [linux]
+
+  '@typescript/typescript-linux-mips64el@7.1.2':
+    resolution: {integrity: sha512-XOOBsphHfdsTli6N7YE7NjkEVimdEABnlM1uebgI7nkmPJfJNjWcx9+y90UnKL/vY6w84XriVtClZySTb4VUTQ==}
+    engines: {node: '>=16.20.0'}
+    cpu: [mips64el]
+    os: [linux]
+
+  '@typescript/typescript-linux-ppc64@7.1.2':
+    resolution: {integrity: sha512-39qp4v0NxL4XMmTpFks6IMSgsDmJnXKXCF7X/QQav3saRdETDIqd2CVN+z3zr/h9xywlwSt3/d+Wf7lmcn3Yow==}
+    engines: {node: '>=16.20.0'}
+    cpu: [ppc64]
+    os: [linux]
+
+  '@typescript/typescript-linux-riscv64@7.1.2':
+    resolution: {integrity: sha512-DLoZiLLG20x0PijSJ6dNzxrrzyTNRSzxg5tJQitP1kUp7noNuaZgVR2LGBnv0/wZQzvTNJZZ1JY5Accsu5GLXQ==}
+    engines: {node: '>=16.20.0'}
+    cpu: [riscv64]
+    os: [linux]
+
+  '@typescript/typescript-linux-s390x@7.1.2':
+    resolution: {integrity: sha512-QM2qw0r6ipAknjGP+MAudLz8A6AWOy+Omy0MI7sFGRfP4XqcHOStZLS4IQa24wyfB6IilEo0jBnEcBpmIcRwyQ==}
+    engines: {node: '>=16.20.0'}
+    cpu: [s390x]
+    os: [linux]
+
+  '@typescript/typescript-linux-x64@7.1.2':
+    resolution: {integrity: sha512-LSv/JtN5OWFCbptROBUlqgGaYF1f7oF8jDCvrZiGIUQJZZEfCWI6QPVzV3L/o8at0PavPSzrjVhfUPdpJvg0cg==}
+    engines: {node: '>=16.20.0'}
+    cpu: [x64]
+    os: [linux]
+
+  '@typescript/typescript-netbsd-arm64@7.1.2':
+    resolution: {integrity: sha512-SIdelBM3Ez7gnKRKX7E+G3amRZxOfFOXNBG1+ctQ2o1WwXu1xv9vFUJZMNtEphmAA+X/kn1qMICra3Ere6xnBw==}
+    engines: {node: '>=16.20.0'}
+    cpu: [arm64]
+    os: [netbsd]
+
+  '@typescript/typescript-netbsd-x64@7.1.2':
+    resolution: {integrity: sha512-2ARc0RcV2C4ZMk5IGY2F7CwxQG109haDqKhW/ipjcqwcpirBA6Hsco80Fd1BEmEsEZZxRCNRsOTYDmry4hmvjg==}
+    engines: {node: '>=16.20.0'}
+    cpu: [x64]
+    os: [netbsd]
+
+  '@typescript/typescript-openbsd-arm64@7.1.2':
+    resolution: {integrity: sha512-7jGJg4ONS55EDZ1XM9NjAh8KMzs12d8Z5D9fNmXZCENUV9w9DsbTi6+tuJkZz+duv/2qwG4DN/uAjl/Hjld/mw==}
+    engines: {node: '>=16.20.0'}
+    cpu: [arm64]
+    os: [openbsd]
+
+  '@typescript/typescript-openbsd-x64@7.1.2':
+    resolution: {integrity: sha512-9eVxgWWbFYKitj1QdWooGuGtkRi9/G0voRkavzDSofnCeKk66fGTRnpl77JoeQvrQURQu2NdbE6W+1giO6Mpnw==}
+    engines: {node: '>=16.20.0'}
+    cpu: [x64]
+    os: [openbsd]
+
+  '@typescript/typescript-sunos-x64@7.1.2':
+    resolution: {integrity: sha512-o38jupUDH8Q+JE1i8CKZU4Qo54LTmpwXec0zajQ9L/hxSR/C/9NRYWa1oTM5KOBIAiPKThx5zCWNs0UNEfIeLg==}
+    engines: {node: '>=16.20.0'}
+    cpu: [x64]
+    os: [sunos]
+
+  '@typescript/typescript-win32-arm64@7.1.2':
+    resolution: {integrity: sha512-rX04yghyJ/j+MHeTZ4tF+UEGxJd5ou3vN8/MhEP1HyiGwxDx+di6AWv7jfQppBW5L31d9eIraIgkI64SDwYiFA==}
+    engines: {node: '>=16.20.0'}
+    cpu: [arm64]
+    os: [win32]
+
+  '@typescript/typescript-win32-x64@7.1.2':
+    resolution: {integrity: sha512-SNVdGaIOq1Ju3DwgbFp6ZgO3mLjR2Glav8VZkTVcfl3yrVVnU5XXKHLHzSNuuQzh/eB72A/+ekqeJ3vr8ofvgQ==}
+    engines: {node: '>=16.20.0'}
+    cpu: [x64]
+    os: [win32]
+
   '@ungap/structured-clone@1.4.0':
     resolution: {integrity: sha512-1mEZtMKPM09vDmQt5y7YvmN2+DFTP7Tg0EWXdic8/C6VRnpb33e4ghisCIE3WZjsE2N8mf+QV1Zqh7ZFYLWInQ==}
 
@@ -3394,9 +3520,9 @@ packages:
     peerDependencies:
       typescript: ^4.7.2 || ^5
 
-  typescript@6.0.3:
-    resolution: {integrity: sha512-y2TvuxSZPDyQakkFRPZHKFm+KKVqIisdg9/CZwm9ftvKXLP8NRWj38/ODjNbr43SsoXqNuAisEf1GdCxqWcdBw==}
-    engines: {node: '>=14.17'}
+  typescript@7.1.2:
+    resolution: {integrity: sha512-cdQgy9zeZD9/O33DgeCRmRCC2Krndfwy28I/iE3smiIe94nXIxVHOHTWDa/uVFOXVjsUlc6IWAgtn7cGAVIEog==}
+    engines: {node: '>=16.20.0'}
     hasBin: true
 
   uc.micro@3.0.0:
@@ -3632,23 +3758,23 @@ packages:
 
 snapshots:
 
-  '@ammolite/compiler@0.1.4(picomatch@4.0.7)(rollup@4.59.0)(typescript@6.0.3)':
+  '@ammolite/compiler@0.1.4(picomatch@4.0.7)(rollup@4.59.0)(typescript@7.1.2)':
     dependencies:
       es-toolkit: 1.45.1
       esrap: 2.2.3
       fdir: 6.5.0(picomatch@4.0.7)
       oxc-parser: 0.127.0
       rolldown: 1.0.0-rc.17
-      rollup-plugin-tsconfig-paths: 1.5.2(rollup@4.59.0)(typescript@6.0.3)
+      rollup-plugin-tsconfig-paths: 1.5.2(rollup@4.59.0)(typescript@7.1.2)
       ts-vista: 0.2.3
     transitivePeerDependencies:
       - picomatch
       - rollup
       - typescript
 
-  '@ammolite/integration@0.1.4(picomatch@4.0.7)(rollup@4.59.0)(typescript@6.0.3)':
+  '@ammolite/integration@0.1.4(picomatch@4.0.7)(rollup@4.59.0)(typescript@7.1.2)':
     dependencies:
-      '@ammolite/compiler': 0.1.4(picomatch@4.0.7)(rollup@4.59.0)(typescript@6.0.3)
+      '@ammolite/compiler': 0.1.4(picomatch@4.0.7)(rollup@4.59.0)(typescript@7.1.2)
       es-toolkit: 1.45.1
       ts-vista: 0.2.3
       unstorage: 1.17.4
@@ -3677,9 +3803,9 @@ snapshots:
       - typescript
       - uploadthing
 
-  '@ammolite/postcss@0.1.4(picomatch@4.0.7)(postcss@8.5.0)(rollup@4.59.0)(typescript@6.0.3)':
+  '@ammolite/postcss@0.1.4(picomatch@4.0.7)(postcss@8.5.0)(rollup@4.59.0)(typescript@7.1.2)':
     dependencies:
-      '@ammolite/integration': 0.1.4(picomatch@4.0.7)(rollup@4.59.0)(typescript@6.0.3)
+      '@ammolite/integration': 0.1.4(picomatch@4.0.7)(rollup@4.59.0)(typescript@7.1.2)
       ts-vista: 0.2.3
     optionalDependencies:
       postcss: 8.5.0
@@ -3707,9 +3833,9 @@ snapshots:
       - typescript
       - uploadthing
 
-  '@ammolite/rsbuild@0.1.4(@rsbuild/core@1.7.0)(@rspack/core@1.7.0(@swc/helpers@0.5.24))(picomatch@4.0.7)(rollup@4.59.0)(typescript@6.0.3)(vite@7.3.1(@types/node@25.9.6)(jiti@2.6.1))':
+  '@ammolite/rsbuild@0.1.4(@rsbuild/core@1.7.0)(@rspack/core@1.7.0(@swc/helpers@0.5.24))(picomatch@4.0.7)(rollup@4.59.0)(typescript@7.1.2)(vite@7.3.1(@types/node@25.9.6)(jiti@2.6.1))':
     dependencies:
-      '@ammolite/unplugin': 0.1.4(@rspack/core@1.7.0(@swc/helpers@0.5.24))(picomatch@4.0.7)(rollup@4.59.0)(typescript@6.0.3)(vite@7.3.1(@types/node@25.9.6)(jiti@2.6.1))
+      '@ammolite/unplugin': 0.1.4(@rspack/core@1.7.0(@swc/helpers@0.5.24))(picomatch@4.0.7)(rollup@4.59.0)(typescript@7.1.2)(vite@7.3.1(@types/node@25.9.6)(jiti@2.6.1))
       ts-vista: 0.2.3
     optionalDependencies:
       '@rsbuild/core': 1.7.0
@@ -3740,9 +3866,9 @@ snapshots:
       - vite
       - webpack
 
-  '@ammolite/unplugin@0.1.4(@rspack/core@1.7.0(@swc/helpers@0.5.24))(picomatch@4.0.7)(rollup@4.59.0)(typescript@6.0.3)(vite@7.3.1(@types/node@25.9.6)(jiti@2.6.1))':
+  '@ammolite/unplugin@0.1.4(@rspack/core@1.7.0(@swc/helpers@0.5.24))(picomatch@4.0.7)(rollup@4.59.0)(typescript@7.1.2)(vite@7.3.1(@types/node@25.9.6)(jiti@2.6.1))':
     dependencies:
-      '@ammolite/integration': 0.1.4(picomatch@4.0.7)(rollup@4.59.0)(typescript@6.0.3)
+      '@ammolite/integration': 0.1.4(picomatch@4.0.7)(rollup@4.59.0)(typescript@7.1.2)
       es-toolkit: 1.45.1
       ts-vista: 0.2.3
       unplugin: 3.0.0
@@ -3777,15 +3903,15 @@ snapshots:
     optionalDependencies:
       '@biomejs/biome': 2.6.11
 
-  '@apst/tsconfig@1.0.0(typescript@6.0.3)':
+  '@apst/tsconfig@1.0.0(typescript@7.1.2)':
     optionalDependencies:
-      typescript: 6.0.3
+      typescript: 7.1.2
 
-  '@apst/tsdown@0.6.0(tsdown@0.23.10(typescript@6.0.3))':
+  '@apst/tsdown@0.6.0(tsdown@0.23.10(typescript@7.1.2))':
     dependencies:
       es-toolkit: 1.47.1
     optionalDependencies:
-      tsdown: 0.23.10(typescript@6.0.3)
+      tsdown: 0.23.10(typescript@7.1.2)
 
   '@biomejs/biome@2.6.11':
     optionalDependencies:
@@ -4174,25 +4300,25 @@ snapshots:
       errorstacks: 2.4.1
       htm: 3.1.1
 
-  '@lynx-js/qrcode-rsbuild-plugin@0.7.6(@lynx-js/rspeedy@0.19.5(@rspack/core@2.3.7(@swc/helpers@0.5.24))(@types/node@25.9.6)(core-js@3.47.0)(csso@5.0.5)(esbuild@0.27.3)(tslib@2.8.1)(typescript@6.0.3))(@rsbuild/core@1.7.5)':
+  '@lynx-js/qrcode-rsbuild-plugin@0.7.6(@lynx-js/rspeedy@0.19.5(@rspack/core@2.3.7(@swc/helpers@0.5.24))(@types/node@25.9.6)(core-js@3.47.0)(csso@5.0.5)(esbuild@0.27.3)(tslib@2.8.1)(typescript@7.1.2))(@rsbuild/core@1.7.5)':
     optionalDependencies:
-      '@lynx-js/rspeedy': 0.19.5(@rspack/core@2.3.7(@swc/helpers@0.5.24))(@types/node@25.9.6)(core-js@3.47.0)(csso@5.0.5)(esbuild@0.27.3)(tslib@2.8.1)(typescript@6.0.3)
+      '@lynx-js/rspeedy': 0.19.5(@rspack/core@2.3.7(@swc/helpers@0.5.24))(@types/node@25.9.6)(core-js@3.47.0)(csso@5.0.5)(esbuild@0.27.3)(tslib@2.8.1)(typescript@7.1.2)
       '@rsbuild/core': 1.7.5
 
-  '@lynx-js/react-alias-rsbuild-plugin@0.22.9(@lynx-js/react@0.116.3(@lynx-js/types@3.7.0)(@types/react@19.3.0))(@lynx-js/rspeedy@0.19.5(@rspack/core@2.3.7(@swc/helpers@0.5.24))(@types/node@25.9.6)(core-js@3.47.0)(csso@5.0.5)(esbuild@0.27.3)(tslib@2.8.1)(typescript@6.0.3))(@rsbuild/core@1.7.5)':
+  '@lynx-js/react-alias-rsbuild-plugin@0.22.9(@lynx-js/react@0.116.3(@lynx-js/types@3.7.0)(@types/react@19.3.0))(@lynx-js/rspeedy@0.19.5(@rspack/core@2.3.7(@swc/helpers@0.5.24))(@types/node@25.9.6)(core-js@3.47.0)(csso@5.0.5)(esbuild@0.27.3)(tslib@2.8.1)(typescript@7.1.2))(@rsbuild/core@1.7.5)':
     optionalDependencies:
       '@lynx-js/react': 0.116.3(@lynx-js/types@3.7.0)(@types/react@19.3.0)
-      '@lynx-js/rspeedy': 0.19.5(@rspack/core@2.3.7(@swc/helpers@0.5.24))(@types/node@25.9.6)(core-js@3.47.0)(csso@5.0.5)(esbuild@0.27.3)(tslib@2.8.1)(typescript@6.0.3)
+      '@lynx-js/rspeedy': 0.19.5(@rspack/core@2.3.7(@swc/helpers@0.5.24))(@types/node@25.9.6)(core-js@3.47.0)(csso@5.0.5)(esbuild@0.27.3)(tslib@2.8.1)(typescript@7.1.2)
       '@rsbuild/core': 1.7.5
 
   '@lynx-js/react-refresh-webpack-plugin@0.4.7(@lynx-js/react-webpack-plugin@0.15.6(@lynx-js/react@0.116.3(@lynx-js/types@3.7.0)(@types/react@19.3.0))(@lynx-js/template-webpack-plugin@0.17.0(tslib@2.8.1)))':
     dependencies:
       '@lynx-js/react-webpack-plugin': 0.15.6(@lynx-js/react@0.116.3(@lynx-js/types@3.7.0)(@types/react@19.3.0))(@lynx-js/template-webpack-plugin@0.17.0(tslib@2.8.1))
 
-  '@lynx-js/react-rsbuild-plugin@0.22.9(@lynx-js/react@0.116.3(@lynx-js/types@3.7.0)(@types/react@19.3.0))(@lynx-js/rspeedy@0.19.5(@rspack/core@2.3.7(@swc/helpers@0.5.24))(@types/node@25.9.6)(core-js@3.47.0)(csso@5.0.5)(esbuild@0.27.3)(tslib@2.8.1)(typescript@6.0.3))(@rsbuild/core@1.7.5)(csso@5.0.5)(esbuild@0.27.3)(tslib@2.8.1)':
+  '@lynx-js/react-rsbuild-plugin@0.22.9(@lynx-js/react@0.116.3(@lynx-js/types@3.7.0)(@types/react@19.3.0))(@lynx-js/rspeedy@0.19.5(@rspack/core@2.3.7(@swc/helpers@0.5.24))(@types/node@25.9.6)(core-js@3.47.0)(csso@5.0.5)(esbuild@0.27.3)(tslib@2.8.1)(typescript@7.1.2))(@rsbuild/core@1.7.5)(csso@5.0.5)(esbuild@0.27.3)(tslib@2.8.1)':
     dependencies:
       '@lynx-js/css-extract-webpack-plugin': 0.11.3(@lynx-js/template-webpack-plugin@0.17.0(tslib@2.8.1))
-      '@lynx-js/react-alias-rsbuild-plugin': 0.22.9(@lynx-js/react@0.116.3(@lynx-js/types@3.7.0)(@types/react@19.3.0))(@lynx-js/rspeedy@0.19.5(@rspack/core@2.3.7(@swc/helpers@0.5.24))(@types/node@25.9.6)(core-js@3.47.0)(csso@5.0.5)(esbuild@0.27.3)(tslib@2.8.1)(typescript@6.0.3))(@rsbuild/core@1.7.5)
+      '@lynx-js/react-alias-rsbuild-plugin': 0.22.9(@lynx-js/react@0.116.3(@lynx-js/types@3.7.0)(@types/react@19.3.0))(@lynx-js/rspeedy@0.19.5(@rspack/core@2.3.7(@swc/helpers@0.5.24))(@types/node@25.9.6)(core-js@3.47.0)(csso@5.0.5)(esbuild@0.27.3)(tslib@2.8.1)(typescript@7.1.2))(@rsbuild/core@1.7.5)
       '@lynx-js/react-refresh-webpack-plugin': 0.4.7(@lynx-js/react-webpack-plugin@0.15.6(@lynx-js/react@0.116.3(@lynx-js/types@3.7.0)(@types/react@19.3.0))(@lynx-js/template-webpack-plugin@0.17.0(tslib@2.8.1)))
       '@lynx-js/react-webpack-plugin': 0.15.6(@lynx-js/react@0.116.3(@lynx-js/types@3.7.0)(@types/react@19.3.0))(@lynx-js/template-webpack-plugin@0.17.0(tslib@2.8.1))
       '@lynx-js/rsbuild-plugin': 0.3.3(@rsbuild/core@1.7.5)(csso@5.0.5)(esbuild@0.27.3)(tslib@2.8.1)
@@ -4204,7 +4330,7 @@ snapshots:
       tiny-invariant: 1.3.3
     optionalDependencies:
       '@lynx-js/react': 0.116.3(@lynx-js/types@3.7.0)(@types/react@19.3.0)
-      '@lynx-js/rspeedy': 0.19.5(@rspack/core@2.3.7(@swc/helpers@0.5.24))(@types/node@25.9.6)(core-js@3.47.0)(csso@5.0.5)(esbuild@0.27.3)(tslib@2.8.1)(typescript@6.0.3)
+      '@lynx-js/rspeedy': 0.19.5(@rspack/core@2.3.7(@swc/helpers@0.5.24))(@types/node@25.9.6)(core-js@3.47.0)(csso@5.0.5)(esbuild@0.27.3)(tslib@2.8.1)(typescript@7.1.2)
       '@rsbuild/core': 1.7.5
     transitivePeerDependencies:
       - '@lynx-js/animax'
@@ -4286,13 +4412,13 @@ snapshots:
       - tslib
       - webpack
 
-  '@lynx-js/rspeedy@0.19.5(@rspack/core@2.3.7(@swc/helpers@0.5.24))(@types/node@25.9.6)(core-js@3.47.0)(csso@5.0.5)(esbuild@0.27.3)(tslib@2.8.1)(typescript@6.0.3)':
+  '@lynx-js/rspeedy@0.19.5(@rspack/core@2.3.7(@swc/helpers@0.5.24))(@types/node@25.9.6)(core-js@3.47.0)(csso@5.0.5)(esbuild@0.27.3)(tslib@2.8.1)(typescript@7.1.2)':
     dependencies:
       '@lynx-js/rsbuild-plugin': 0.3.3(@rsbuild/core@2.3.3(core-js@3.47.0))(csso@5.0.5)(esbuild@0.27.3)(tslib@2.8.1)
       '@rsbuild/core': 2.3.3(core-js@3.47.0)
       '@rsdoctor/core': 2.0.0(@rspack/core@2.3.7(@swc/helpers@0.5.24))(@types/node@25.9.6)
     optionalDependencies:
-      typescript: 6.0.3
+      typescript: 7.1.2
     transitivePeerDependencies:
       - '@lynx-js/animax'
       - '@lynx-js/lynx-core'
@@ -4749,13 +4875,13 @@ snapshots:
     transitivePeerDependencies:
       - '@rspack/core'
 
-  '@rsbuild/plugin-type-check@2.0.0(@rsbuild/core@1.7.5)(@rspack/core@2.3.7(@swc/helpers@0.5.24))(typescript@6.0.3)':
+  '@rsbuild/plugin-type-check@2.0.0(@rsbuild/core@1.7.5)(@rspack/core@2.3.7(@swc/helpers@0.5.24))(typescript@7.1.2)':
     dependencies:
       deepmerge: 4.3.1
       json5: 2.2.3
       reduce-configs: 2.0.1
-      ts-checker-rspack-plugin: 2.0.0(@rspack/core@2.3.7(@swc/helpers@0.5.24))(typescript@6.0.3)
-      typescript: 6.0.3
+      ts-checker-rspack-plugin: 2.0.0(@rspack/core@2.3.7(@swc/helpers@0.5.24))(typescript@7.1.2)
+      typescript: 7.1.2
     optionalDependencies:
       '@rsbuild/core': 1.7.5
     transitivePeerDependencies:
@@ -4787,12 +4913,12 @@ snapshots:
     optionalDependencies:
       '@rspack/core': 2.3.7(@swc/helpers@0.5.24)
 
-  '@rslib/core@1.1.3(core-js@3.47.0)(typescript@6.0.3)':
+  '@rslib/core@1.1.3(core-js@3.47.0)(typescript@7.1.2)':
     dependencies:
       '@rsbuild/core': 2.3.10(core-js@3.47.0)
-      rsbuild-plugin-dts: 1.1.3(@rsbuild/core@2.3.10(core-js@3.47.0))(typescript@6.0.3)
+      rsbuild-plugin-dts: 1.1.3(@rsbuild/core@2.3.10(core-js@3.47.0))(typescript@7.1.2)
     optionalDependencies:
-      typescript: 6.0.3
+      typescript: 7.1.2
     transitivePeerDependencies:
       - '@module-federation/runtime-tools'
       - '@swc-next/parser-wasm'
@@ -5164,6 +5290,69 @@ snapshots:
       '@typescript/native-preview-linux-x64': 7.0.0-dev.20260707.2
       '@typescript/native-preview-win32-arm64': 7.0.0-dev.20260707.2
       '@typescript/native-preview-win32-x64': 7.0.0-dev.20260707.2
+
+  '@typescript/typescript-aix-ppc64@7.1.2':
+    optional: true
+
+  '@typescript/typescript-android-arm64@7.1.2':
+    optional: true
+
+  '@typescript/typescript-darwin-arm64@7.1.2':
+    optional: true
+
+  '@typescript/typescript-darwin-x64@7.1.2':
+    optional: true
+
+  '@typescript/typescript-freebsd-arm64@7.1.2':
+    optional: true
+
+  '@typescript/typescript-freebsd-x64@7.1.2':
+    optional: true
+
+  '@typescript/typescript-linux-arm64@7.1.2':
+    optional: true
+
+  '@typescript/typescript-linux-arm@7.1.2':
+    optional: true
+
+  '@typescript/typescript-linux-loong64@7.1.2':
+    optional: true
+
+  '@typescript/typescript-linux-mips64el@7.1.2':
+    optional: true
+
+  '@typescript/typescript-linux-ppc64@7.1.2':
+    optional: true
+
+  '@typescript/typescript-linux-riscv64@7.1.2':
+    optional: true
+
+  '@typescript/typescript-linux-s390x@7.1.2':
+    optional: true
+
+  '@typescript/typescript-linux-x64@7.1.2':
+    optional: true
+
+  '@typescript/typescript-netbsd-arm64@7.1.2':
+    optional: true
+
+  '@typescript/typescript-netbsd-x64@7.1.2':
+    optional: true
+
+  '@typescript/typescript-openbsd-arm64@7.1.2':
+    optional: true
+
+  '@typescript/typescript-openbsd-x64@7.1.2':
+    optional: true
+
+  '@typescript/typescript-sunos-x64@7.1.2':
+    optional: true
+
+  '@typescript/typescript-win32-arm64@7.1.2':
+    optional: true
+
+  '@typescript/typescript-win32-x64@7.1.2':
+    optional: true
 
   '@ungap/structured-clone@1.4.0': {}
 
@@ -6344,14 +6533,14 @@ snapshots:
 
   resolve-pkg-maps@1.0.0: {}
 
-  rolldown-plugin-dts@0.31.0(rolldown@1.5.0)(typescript@6.0.3):
+  rolldown-plugin-dts@0.31.0(rolldown@1.5.0)(typescript@7.1.2):
     dependencies:
       get-tsconfig: 5.0.0-beta.7
       obug: 3.0.0
       rolldown: 1.5.0
       yuku: 0.30.1
     optionalDependencies:
-      typescript: 6.0.3
+      typescript: 7.1.2
     transitivePeerDependencies:
       - '@yuku-toolchain/wasm'
 
@@ -6398,10 +6587,10 @@ snapshots:
       '@rolldown/binding-win32-arm64-msvc': 1.5.0
       '@rolldown/binding-win32-x64-msvc': 1.5.0
 
-  rollup-plugin-tsconfig-paths@1.5.2(rollup@4.59.0)(typescript@6.0.3):
+  rollup-plugin-tsconfig-paths@1.5.2(rollup@4.59.0)(typescript@7.1.2):
     dependencies:
       rollup: 4.59.0
-      typescript-paths: 1.5.1(typescript@6.0.3)
+      typescript-paths: 1.5.1(typescript@7.1.2)
     transitivePeerDependencies:
       - typescript
 
@@ -6436,13 +6625,13 @@ snapshots:
       '@rollup/rollup-win32-x64-msvc': 4.59.0
       fsevents: 2.3.3
 
-  rsbuild-plugin-dts@1.1.3(@rsbuild/core@2.3.10(core-js@3.47.0))(typescript@6.0.3):
+  rsbuild-plugin-dts@1.1.3(@rsbuild/core@2.3.10(core-js@3.47.0))(typescript@7.1.2):
     dependencies:
       '@rsbuild/core': 2.3.10(core-js@3.47.0)
       '@swc-next/parser': 0.11.0
       '@swc-next/walker': 0.11.0
     optionalDependencies:
-      typescript: 6.0.3
+      typescript: 7.1.2
     transitivePeerDependencies:
       - '@swc-next/parser-wasm'
 
@@ -6632,22 +6821,22 @@ snapshots:
 
   triple-beam@1.4.1: {}
 
-  ts-checker-rspack-plugin@2.0.0(@rspack/core@2.3.7(@swc/helpers@0.5.24))(typescript@6.0.3):
+  ts-checker-rspack-plugin@2.0.0(@rspack/core@2.3.7(@swc/helpers@0.5.24))(typescript@7.1.2):
     dependencies:
       '@rspack/lite-tapable': 1.3.0
       chokidar: 6.0.1
       memfs: 4.80.1
-      typescript: 6.0.3
+      typescript: 7.1.2
     optionalDependencies:
       '@rspack/core': 2.3.7(@swc/helpers@0.5.24)
 
   ts-vista@0.2.3: {}
 
-  tsconfck@3.1.6(typescript@6.0.3):
+  tsconfck@3.1.6(typescript@7.1.2):
     optionalDependencies:
-      typescript: 6.0.3
+      typescript: 7.1.2
 
-  tsdown@0.23.10(typescript@6.0.3):
+  tsdown@0.23.10(typescript@7.1.2):
     dependencies:
       cac: 7.1.1
       defu: 6.1.7
@@ -6657,14 +6846,14 @@ snapshots:
       obug: 3.0.0
       picomatch: 4.0.7
       rolldown: 1.5.0
-      rolldown-plugin-dts: 0.31.0(rolldown@1.5.0)(typescript@6.0.3)
+      rolldown-plugin-dts: 0.31.0(rolldown@1.5.0)(typescript@7.1.2)
       tinyexec: 1.5.1
       tinyglobby: 0.2.17
       tinyps: 0.5.2
       unconfig-core: 7.5.0
       verkit: 0.5.0
     optionalDependencies:
-      typescript: 6.0.3
+      typescript: 7.1.2
     transitivePeerDependencies:
       - '@volar/typescript'
       - '@vue/language-core'
@@ -6707,11 +6896,33 @@ snapshots:
       possible-typed-array-names: 1.1.0
       reflect.getprototypeof: 1.0.10
 
-  typescript-paths@1.5.1(typescript@6.0.3):
+  typescript-paths@1.5.1(typescript@7.1.2):
     dependencies:
-      typescript: 6.0.3
+      typescript: 7.1.2
 
-  typescript@6.0.3: {}
+  typescript@7.1.2:
+    optionalDependencies:
+      '@typescript/typescript-aix-ppc64': 7.1.2
+      '@typescript/typescript-android-arm64': 7.1.2
+      '@typescript/typescript-darwin-arm64': 7.1.2
+      '@typescript/typescript-darwin-x64': 7.1.2
+      '@typescript/typescript-freebsd-arm64': 7.1.2
+      '@typescript/typescript-freebsd-x64': 7.1.2
+      '@typescript/typescript-linux-arm': 7.1.2
+      '@typescript/typescript-linux-arm64': 7.1.2
+      '@typescript/typescript-linux-loong64': 7.1.2
+      '@typescript/typescript-linux-mips64el': 7.1.2
+      '@typescript/typescript-linux-ppc64': 7.1.2
+      '@typescript/typescript-linux-riscv64': 7.1.2
+      '@typescript/typescript-linux-s390x': 7.1.2
+      '@typescript/typescript-linux-x64': 7.1.2
+      '@typescript/typescript-netbsd-arm64': 7.1.2
+      '@typescript/typescript-netbsd-x64': 7.1.2
+      '@typescript/typescript-openbsd-arm64': 7.1.2
+      '@typescript/typescript-openbsd-x64': 7.1.2
+      '@typescript/typescript-sunos-x64': 7.1.2
+      '@typescript/typescript-win32-arm64': 7.1.2
+      '@typescript/typescript-win32-x64': 7.1.2
 
   uc.micro@3.0.0: {}
 
@@ -6762,11 +6973,11 @@ snapshots:
 
   verkit@0.5.0: {}
 
-  vite-tsconfig-paths@6.1.1(supports-color@8.1.1)(typescript@6.0.3)(vite@7.3.1(@types/node@25.9.6)(jiti@2.6.1)):
+  vite-tsconfig-paths@6.1.1(supports-color@8.1.1)(typescript@7.1.2)(vite@7.3.1(@types/node@25.9.6)(jiti@2.6.1)):
     dependencies:
       debug: 4.4.3(supports-color@8.1.1)
       globrex: 0.1.2
-      tsconfck: 3.1.6(typescript@6.0.3)
+      tsconfck: 3.1.6(typescript@7.1.2)
       vite: 7.3.1(@types/node@25.9.6)(jiti@2.6.1)
     transitivePeerDependencies:
       - supports-color
